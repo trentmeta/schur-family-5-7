@@ -1,0 +1,7 @@
+*.cnf
+*.lrat
+encoder_pruned
+audit_cnf
+__pycache__/
+work/
+certificates/finite/
